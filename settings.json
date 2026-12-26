@@ -1,0 +1,89 @@
+{
+  "bot-account": {
+    "username": "vathsa",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "play.barfismp.fun",
+    "port": 25565,
+    "try-creative": false
+  },
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 100,
+    "z": 0
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "CHANGE_ME"
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": false,
+      "stay-still": true
+    },
+    "chat-messages": {
+      "enabled": false,
+      "repeat": true,
+      "repeat-delay": 120,
+      "messages": [
+        "I'm a regular player",
+        "I like to play Minecraft!",
+        "Just hanging out",
+        "Nice server!",
+        "hi i am gay"
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 3000,
+    "max-reconnect-delay": 120000
+  },
+  "movement": {
+    "enabled": true,
+    "circle-walk": {
+      "enabled": false,
+      "radius": 5,
+      "speed": 5000
+    },
+    "look-around": {
+      "enabled": true,
+      "interval": 8000
+    },
+    "random-jump": {
+      "enabled": true,
+      "interval": 15000
+    }
+  },
+  "tpa": {
+    "enabled": true,
+    "accept-command": "/tpaccept",
+    "allowed-players": [
+      "SuperCoolBaccon"
+    ]
+  },
+  "modules": {
+    "avoidMobs": true,
+    "combat": true,
+    "beds": true,
+    "chat": true,
+    "console-commands": true
+  },
+  "combat": {
+    "attack-mobs": true,
+    "auto-eat": true
+  },
+  "beds": {
+    "pick-up-day": true,
+    "place-night": true
+  },
+  "chat": {
+    "respond": false,
+    "tpWhitelist": [
+      "YOUR_MINECRAFT_USERNAME"
+    ]
+  }
+}
